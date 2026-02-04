@@ -1,0 +1,62 @@
+/* _content/BulkyWeb/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* 
+  Documentation: 
+  Learn more about bundling and minification here: 
+  https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification 
+*/
+
+/* Style for Navbar Brand */
+a.navbar-brand[b-0n66aqhna2] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+/* General Anchor Tag Styling */
+a[b-0n66aqhna2] {
+  color: #0077cc;
+}
+
+/* Primary Button Styling */
+.btn-primary[b-0n66aqhna2] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+/* Active State for Pills Navigation */
+.nav-pills .nav-link.active[b-0n66aqhna2], 
+.nav-pills .show > .nav-link[b-0n66aqhna2] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+/* Border Styling */
+.border-top[b-0n66aqhna2] {
+  border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom[b-0n66aqhna2] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Box Shadow Effect */
+.box-shadow[b-0n66aqhna2] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+/* Accept Policy Button Styling */
+button.accept-policy[b-0n66aqhna2] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+/* Footer Styling */
+.footer[b-0n66aqhna2] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

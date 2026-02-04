@@ -1,0 +1,59 @@
+@model Category
+
+<!-- Form for creating a new category -->
+<form method="post">
+    <div class="border p-3 mt-4">
+        
+        <!-- Page Heading -->
+        <div class="row pb-2">
+            <h2 class="text-primary">Create Category</h2>
+            <hr />
+        </div>
+
+        <!-- Display validation errors for the entire model -->
+        <div asp-validation-summary="ModelOnly"></div>
+
+        <!-- Category Name Input Field -->
+        <div class="mb-3 row p-1">
+            <!-- Label for Category Name -->
+            <label asp-for="Name" class="p-0"></label>
+            <!-- Input field for Category Name -->
+            <input asp-for="Name" class="form-control">
+            <!-- Displays validation error message for Name -->
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+
+        <!-- Display Order Input Field -->
+        <div class="mb-3 row p-1">
+            <!-- Label for Display Order -->
+            <label asp-for="DisplayOrder" class="p-0"></label>
+            <!-- Input field for Display Order -->
+            <input asp-for="DisplayOrder" class="form-control">
+            <!-- Displays validation error message for Display Order -->
+            <span asp-validation-for="DisplayOrder" class="text-danger"></span>
+        </div>
+
+        <!-- Action Buttons: Submit (Create) and Back -->
+        <div class="row">
+            <!-- Create Button -->
+            <div class="col-6 col-md-3">
+                <button type="submit" class="btn btn-primary form-control">
+                    Create
+                </button>
+            </div>
+            <!-- Back to Category List Button -->
+            <div class="col-6 col-md-3">
+                <a asp-controller="Category" asp-action="Index" 
+                   class="btn btn-outline-secondary border form-control">
+                    Back to list
+                </a>
+            </div>
+        </div>
+
+    </div>
+</form>
+
+<!-- Section for adding client-side validation scripts -->
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
